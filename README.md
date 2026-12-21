@@ -34,7 +34,8 @@ SecureBank ATM Terminal bridges a physical bare-metal microcontroller environmen
 ## Block Diagram & System Workflow:
 
 **1. Block Diagram:**
-<img width="1672" height="941" alt="block-diagram (2)" src="https://github.com/user-attachments/assets/d42935b5-c664-4a4f-9f59-7b1986dcdfe2" />
+<img width="1737" height="906" alt="SecureBank ATM System Block Diagram" src="https://github.com/user-attachments/assets/e7440a72-7c0b-40f5-b981-4f9e4d901ee1" />
+
 
 **2. System Workflow:**
 <img width="1536" height="1024" alt="flowchart" src="https://github.com/user-attachments/assets/aee8f0dc-63b8-411f-aa21-d9bf4863fa6e" />
